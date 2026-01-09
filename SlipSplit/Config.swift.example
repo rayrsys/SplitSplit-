@@ -1,0 +1,21 @@
+//
+//  Config.swift.example
+//  SlipSplit
+//
+//  This is a template file. Copy this to Config.swift and add your API key.
+//
+
+import Foundation
+
+enum Config {
+    static var googleAIAPIKey: String {
+        // First try to get from environment variable
+        if let apiKey = ProcessInfo.processInfo.environment["GOOGLE_AI_API_KEY"] {
+            return apiKey
+        }
+
+        // IMPORTANT: Add your API key here or use environment variable
+        // Get your free API key from: https://makersuite.google.com/app/apikey
+        return "YOUR_GOOGLE_AI_API_KEY_HERE"
+    }
+}
